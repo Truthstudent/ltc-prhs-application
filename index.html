@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Light of Truth Center – Live-In Peer Recovery Housing Specialist Interest Form</title>
+  <meta name="description" content="Apply your lived experience in recovery to serve women at the Light of Truth Center. Complete this interest form and we'll contact you within 24-48 hours."/>
+
+  <style>
+    :root{
+      --sage:#8BAA8E;
+      --deep-sage:#5D7A60;
+      --purple:#6B4FA3;
+      --tan:#EEE7DB;
+      --gold:#C6A559;
+      --ink:#1f2937;
+      --bg:#faf9f7;
+      --white:#ffffff;
+      --error:#b91c1c;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";color:var(--ink);background:var(--bg)}
+    a{color:var(--purple);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{
+      background:linear-gradient(120deg, var(--sage), var(--purple));
+      color:var(--white);
+      padding:56px 24px;
+      position:relative;
+      overflow:hidden;
+    }
+    header .container{position:relative;z-index:2}
+    .badge{
+      display:inline-block;
+      background:rgba(255,255,255,.18);
+      border:1px solid rgba(255,255,255,.35);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      letter-spacing:.4px;
+      margin-bottom:14px;
+    }
+    h1{margin:0 0 10px;font-size:36px;line-height:1.15}
+    .sub{opacity:.95;font-size:16px;max-width:760px}
+    .card{
+      background:var(--white);
+      border:1px solid #e5e7eb;
+      border-radius:16px;
+      padding:24px;
+      box-shadow:0 10px 24px rgba(0,0,0,.04);
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:20px;
+    }
+    @media(min-width:960px){
+      .grid{grid-template-columns:1.1fr .9fr}
+    }
+    h2{margin:0 0 12px;font-size:22px}
+    ul{margin:10px 0 0 18px}
+    .kicker{font-weight:600;color:var(--deep-sage);text-transform:uppercase;letter-spacing:.08em;font-size:12px;margin-bottom:6px}
+    label{display:block;font-weight:600;margin:14px 0 6px}
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="number"],
+    select,
+    textarea{
+      width:100%;
+      padding:12px 14px;
+      border:1px solid #d1d5db;
+      border-radius:10px;
+      font-size:15px;
+      transition:border-color .2s, box-shadow .2s;
+      background:#fff;
+    }
+    textarea{min-height:120px;resize:vertical}
+    input:focus, textarea:focus, select:focus{
+      outline:none;border-color:var(--purple);
+      box-shadow:0 0 0 4px rgba(107,79,163,.12);
+    }
+    .row{display:grid;grid-template-columns:1fr;gap:14px}
+    @media(min-width:640px){
+      .row.two{grid-template-columns:1fr 1fr}
+      .row.three{grid-template-columns:1fr 1fr 1fr}
+    }
+    .help{font-size:12px;color:#6b7280;margin-top:6px}
+    .cta{
+      display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:18px
+    }
+    .btn{
+      appearance:none;border:none;cursor:pointer;
+      padding:12px 18px;border-radius:12px;
+      font-weight:700;letter-spacing:.3px
+    }
+    .btn.primary{background:var(--purple);color:#fff}
+    .btn.secondary{background:var(--tan);color:#111;border:1px solid #e5e7eb}
+    .notice{
+      background:linear-gradient(90deg, rgba(198,165,89,.15), rgba(139,170,142,.12));
+      border:1px solid rgba(198,165,89,.4);
+      padding:12px 14px;border-radius:12px;font-size:14px
+    }
+    footer{padding:32px 24px;color:#6b7280;text-align:center}
+    .list-check li{margin-bottom:8px}
+    .list-check li::marker{color:var(--deep-sage)}
+    .req{color:var(--error);margin-left:4px}
+    
+    /* Success message styling */
+    .success-message{
+      display:none;
+      background:linear-gradient(90deg, rgba(139,170,142,.2), rgba(139,170,142,.1));
+      border:2px solid var(--sage);
+      padding:20px;
+      border-radius:12px;
+      margin-top:20px;
+      text-align:center;
+    }
+    .success-message.show{display:block}
+    .success-message h3{margin:0 0 10px;color:var(--deep-sage)}
+  </style>
+</head>
+<body>
+  <header role="banner">
+    <div class="container">
+      <span class="badge">Immediate Opportunity • Baltimore, MD</span>
+      <h1>Live-In Peer Recovery Housing Specialist</h1>
+      <p class="sub">Bring your lived experience to a healing-centered home for women in recovery. Share your strength, model hope, and help residents rise. <strong>Complete the form below</strong> — we'll reach out within <strong>24-48 hours</strong>.</p>
+    </div>
+  </header>
+
+  <main class="container" role="main">
+    <div class="grid">
+      <!-- FORM CARD -->
+      <section class="card" aria-labelledby="formTitle">
+        <div class="kicker">Tell us about you</div>
+        <h2 id="formTitle">Interest Form</h2>
+        <form id="interestForm" novalidate>
+          <div class="row two">
+            <div>
+              <label for="fullName">Full Name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="fullName" name="Full Name" autocomplete="name" required placeholder="First and Last Name" />
+            </div>
+            <div>
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="Email" autocomplete="email" required placeholder="you@example.com" />
+            </div>
+          </div>
+
+          <div class="row two">
+            <div>
+              <label for="bestContact">Best Way to Contact You <span class="req" aria-hidden="true">*</span></label>
+              <select id="bestContact" name="Best Way to Contact" required>
+                <option value="" disabled selected>Select one…</option>
+                <option>Email</option>
+                <option>Phone</option>
+                <option>Text</option>
+              </select>
+            </div>
+            <div>
+              <label for="phone">Phone (if Phone/Text is best)</label>
+              <input type="tel" id="phone" name="Phone" placeholder="(###) ###-####" />
+            </div>
+          </div>
+
+          <div class="row two">
+            <div>
+              <label for="yearsSober">Years Sober/Clean <span class="req" aria-hidden="true">*</span></label>
+              <input type="number" id="yearsSober" name="Years Sober/Clean" inputmode="numeric" min="0" step="0.1" required placeholder="e.g., 1.5" />
+              <p class="help">Minimum preferred: 1-2 years.</p>
+            </div>
+            <div>
+              <label for="credentials">Do you hold a CPRS (Certified Peer Recovery Specialist)?</label>
+              <select id="credentials" name="CPRS">
+                <option value="" selected>Prefer not to say</option>
+                <option>Yes</option>
+                <option>No</option>
+                <option>In progress</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="strengths">What do you bring to the table? <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="strengths" name="What I Bring" required placeholder="Skills, strengths, training, lived experience, languages, availability, etc."></textarea>
+          </div>
+
+          <div>
+            <label for="why">Why do you desire this position? <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="why" name="Why I Desire This Role" required placeholder="Share your heart and your 'why'."></textarea>
+          </div>
+
+          <div class="notice" role="note">
+            When you click <strong>Send by Email</strong>, your email app will open with all responses pre-filled. Please send it to
+            <strong>info@lightoftruthcenter.org</strong>. Upon receipt, we will contact you within <strong>24-48 hours</strong>.
+          </div>
+
+          <div class="cta">
+            <button type="button" class="btn primary" onclick="sendEmail()">Send by Email</button>
+            <button type="reset" class="btn secondary">Clear Form</button>
+          </div>
+
+          <p class="help">If your device doesn't open an email automatically, scroll below for a copy-and-paste fallback.</p>
+        </form>
+
+        <div id="successMessage" class="success-message">
+          <h3>✓ Email Opened Successfully!</h3>
+          <p>Please send the pre-filled email to complete your application. We'll respond within 24-48 hours.</p>
+        </div>
+
+        <hr style="margin:24px 0;border:none;border-top:1px solid #e5e7eb" />
+
+        <div>
+          <h2>Manual Copy & Paste (Fallback)</h2>
+          <p>Copy the template below and email to <strong><a href="mailto:info@lightoftruthcenter.org">info@lightoftruthcenter.org</a></strong>.
+            We'll respond within 24-48 hours.</p>
+          <pre id="fallbackTemplate" style="white-space:pre-wrap;background:#f9fafb;border:1px solid #e5e7eb;padding:14px;border-radius:12px;font-size:13px">Subject: PRHS Interest – [Your Name]
+
+Full Name:
+Email:
+Best Way to Contact:
+Phone (if applicable):
+Years Sober/Clean:
+CPRS (Yes/No/In progress):
+What I Bring:
+Why I Desire This Role:
+
+I understand that a background check is required and training will be provided for the PRHS role.</pre>
+          <button class="btn secondary" onclick="copyFallback()">Copy Template</button>
+          <span id="copyStatus" class="help" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <!-- DETAILS CARD -->
+      <aside class="card" aria-labelledby="detailsTitle">
+        <div class="kicker">About the role</div>
+        <h2 id="detailsTitle">What to Expect</h2>
+        <ul class="list-check">
+          <li>Live-in position at a women's recovery residence (Baltimore, MD).</li>
+          <li>Minimum 1-2 years in recovery; background check required.</li>
+          <li>CPRS required (or actively working toward it); PRHS training provided.</li>
+          <li>Support residents with compassionate, wellness-informed care and loving accountability.</li>
+          <li>Model recovery principles; maintain a safe, drug- & alcohol-free home.</li>
+        </ul>
+
+        <h2 style="margin-top:18px">Questions?</h2>
+        <p>Write us at <a href="mailto:info@lightoftruthcenter.org">info@lightoftruthcenter.org</a>.</p>
+
+        <h2 style="margin-top:18px">Equal Opportunity</h2>
+        <p>Light of Truth Center, Inc. is an equal opportunity employer. We welcome applicants of all backgrounds who share our mission.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="container" role="contentinfo">
+    <p>&copy; <span id="year"></span> Light of Truth Center, Inc. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const LTC_EMAIL = "info@lightoftruthcenter.org";
+
+    function validateForm(){
+      const form = document.getElementById('interestForm');
+      const requiredIds = ['fullName','email','bestContact','yearsSober','strengths','why'];
+      for (const id of requiredIds){
+        const el = document.getElementById(id);
+        if(!el || !el.value || (el.tagName==='SELECT' && !el.value)){
+          alert('Please complete all required fields.');
+          el && el.focus();
+          return false;
+        }
+      }
+      // Basic email pattern
+      const email = document.getElementById('email').value.trim();
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if(!emailOk){ 
+        alert('Please enter a valid email address.'); 
+        document.getElementById('email').focus();
+        return false; 
+      }
+      return true;
+    }
+
+    function sendEmail(){
+      if(!validateForm()) return;
+
+      const name = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const best = document.getElementById('bestContact').value;
+      const phone = document.getElementById('phone').value.trim();
+      const years = document.getElementById('yearsSober').value.trim();
+      const cprs = document.getElementById('credentials').value || 'Prefer not to say';
+      const strengths = document.getElementById('strengths').value.trim();
+      const why = document.getElementById('why').value.trim();
+
+      const subject = encodeURIComponent(`PRHS Interest – ${name}`);
+      const body = encodeURIComponent(
+`Full Name: ${name}
+Email: ${email}
+Best Way to Contact: ${best}
+Phone (if applicable): ${phone}
+Years Sober/Clean: ${years}
+CPRS (Yes/No/In progress): ${cprs}
+
+What I Bring:
+${strengths}
+
+Why I Desire This Role:
+${why}
+
+I understand that a background check is required and training will be provided for the PRHS role.`);
+
+      const href = `mailto:${LTC_EMAIL}?subject=${subject}&body=${body}`;
+      window.location.href = href;
+      
+      // Show success message
+      document.getElementById('successMessage').classList.add('show');
+      setTimeout(() => {
+        document.getElementById('successMessage').classList.remove('show');
+      }, 8000);
+    }
+
+    function copyFallback(){
+      const el = document.getElementById('fallbackTemplate');
+      const text = el.textContent;
+      
+      // Modern clipboard API
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          document.getElementById('copyStatus').textContent = '✓ Template copied to clipboard!';
+          setTimeout(() => {
+            document.getElementById('copyStatus').textContent = '';
+          }, 3000);
+        }).catch(() => {
+          fallbackCopy();
+        });
+      } else {
+        fallbackCopy();
+      }
+    }
+    
+    function fallbackCopy(){
+      const el = document.getElementById('fallbackTemplate');
+      const range = document.createRange();
+      range.selectNode(el);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      try {
+        document.execCommand('copy');
+        document.getElementById('copyStatus').textContent = '✓ Template copied!';
+        setTimeout(() => {
+          document.getElementById('copyStatus').textContent = '';
+        }, 3000);
+      } catch(e){
+        document.getElementById('copyStatus').textContent = 'Please select the text and copy manually (Ctrl+C or Cmd+C)';
+      }
+      sel.removeAllRanges();
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
